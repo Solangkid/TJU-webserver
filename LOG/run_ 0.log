@@ -1,0 +1,7 @@
+
+[2024-06-13 02:40:03 UTC] [ACCESS]  [client 4] request: [GET /index.html HTTP/1.1] respond: [HTTP/1.1 200 OK] 803  [liso_server.c] [line:168] [main]
+[2024-06-13 02:43:24 UTC] [ERROR]  [client 4]
+	[400 Bad request] The response content could not be parsed correctly  [liso_server.c] [line:113] [main]
+[2024-06-13 02:43:36 UTC] [ERROR]  [client 4]
+	[501 Not Implemented] The currently entered request is CONNECT, not yet implemented  [liso_server.c] [line:148] [main]
+[2024-06-13 02:43:51 UTC] [ACCESS]  [client 4] request: [HEAD /index.html HTTP/1.1] respond: [HTTP/1.1 200 OK] 0  [liso_server.c] [line:188] [main]
