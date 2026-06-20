@@ -1,0 +1,7 @@
+CONNECT www.web-tinker.com:80 HTTP/1.1
+Host: www.web-tinker.com:80
+Proxy-Connection: Keep-Alive
+Proxy-Authorization: Basic *
+Content-Length: 0
+
+
